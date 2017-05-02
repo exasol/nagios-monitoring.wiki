@@ -1,4 +1,3 @@
-# Installing and managing the EXASOL nagios docker container
 The first step for the installation procedure is to create a new docker instance with the EXASOL nagios image. This image is publicly available and you can find it using the command line options of docker:
 ```
 root@demo ~ # docker search EXASOL
