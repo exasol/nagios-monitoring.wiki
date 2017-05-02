@@ -3,9 +3,8 @@
 # Introduction
 The EXASOL nagios monitoring container provides users a simple starting point for setting up a monitoring system for your EXASOL database. By running the installation procedure, a fully working nagios monitoring container will be created and some initial services configured. Afterwards, you can either use this container as your monitoring solution, or extract the nagios configuration for your own monitoring tool. 
 
-# Table of contents
 * [Necessary preparations on EXASOL database clusters](https://github.com/EXASOL/nagios-monitoring/wiki/Necessary-preparations-on-EXASOL-database-clusters)
-* Installing and managing the EXASOL nagios docker container
+* [Installing and managing the EXASOL nagios docker container](https://github.com/EXASOL/nagios-monitoring/wiki/Installing-and-managing-the-EXASOL-nagios-docker-container)
 * Using SNMPv3 plugins
 * Troubleshooting / Known problems
 * Sources
