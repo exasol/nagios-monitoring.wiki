@@ -6,5 +6,5 @@ The EXASOL nagios monitoring container provides users a simple starting point fo
 * [Necessary preparations on EXASOL database clusters](https://github.com/EXASOL/nagios-monitoring/wiki/Necessary-preparations-on-EXASOL-database-clusters)
 * [Installing and managing the EXASOL nagios docker container](https://github.com/EXASOL/nagios-monitoring/wiki/Installing-and-managing-the-EXASOL-nagios-docker-container)
 * Using SNMPv3 plugins
-* Troubleshooting / Known problems
+* [Troubleshooting / Known problems](https://github.com/EXASOL/nagios-monitoring/wiki/Troubleshooting---Known-problems)
 * Sources
