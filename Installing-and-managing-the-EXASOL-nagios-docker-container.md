@@ -8,11 +8,11 @@ exasol/nagios-monitoring   lighttpd + nagios3 for EXASolution DB inst...   0    
 
 The nagios monitoring image needs a port for the nagios web interface. If your local port "443" isn't used yet, we suggest to use this port for the web interface. 
 ```
-docker create -p<your local port>:443 --name <docker container name> --hostname <hostname inside container> exasol/nagios-monitoring:latest
+docker create -p <your local port>:443 --name <docker container name> --hostname <hostname inside container> exasol/nagios-monitoring:latest
 ```
 Example for default HTTPS port 443 and "exasol-nagios" as name for the container:
 ```
-docker create -p443:443 --name exasol-nagios --hostname exasol-nagios exasol/nagios-monitoring:latest
+docker create -p 443:443 --name exasol-nagios --hostname exasol-nagios exasol/nagios-monitoring:latest
 ```
 After creating the instance we are able to start it:
 ```
