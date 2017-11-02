@@ -82,10 +82,12 @@ This plugin checks if the given database instance is connectable and will provid
 * swap usage
 * number of users
 * number of running queries
+* number of transaction conflicts
+* hightest duration of transaction conflicts (creates a warning if duration > 3600 seconds)
 
 Please note that you have to set up the EXASOL ODBC driver and the pyodbc package for Python if you want to use this plugin in your on environment. The driver path is currently hard coded and looks like this:
 ```
-odbcDriver              = '/opt/exasol/EXASOL_ODBC-6.0.0/lib/linux/x86_64/libexaodbc-uo2214lv2.so'
+odbcDriver              = '/opt/exasol/EXASOL_ODBC-6.0.4/lib/linux/x86_64/libexaodbc-uo2214lv2.so'
 ```
 #### Plugin Parameters
 ```
@@ -124,7 +126,7 @@ EXAoperation XMLRPC database disk usage monitor (version 02.06)
 
 
 ### Available Cluster Nodes (check\_nodes.py)
-TBD
+Simple plugin to check the number of nodes in your cluster. This check will get critical if one or more nodes are missing.
 
 ### Available Cluster Services (check\_services.py)
-TBD
+Simple plugin that checks if all services are running or not. If somethings went wrong on your EXASOL cluster you will get a critical alert from this plugin.
