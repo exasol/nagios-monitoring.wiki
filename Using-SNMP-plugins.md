@@ -8,8 +8,8 @@ Please note that those SNMP plugins are currently only available to enterprise c
 
 ## Create and deploy SNMPd configurations
 If you have an enterprise account on our user portal, you can have a look at these two solutions:
-* [Install HP SPP via XML-RPC, SOL-465](https://www.exasol.com/support/browse/SOL-465) 
-* [Install DELL OMSA via XML-RPC, SOL-466](https://www.exasol.com/support/browse/SOL-466)
+* [Install DELL OMSA via XML-RPC, SOL-465](https://www.exasol.com/support/browse/SOL-465) 
+* [Install HP SPP via XML-RPC, SOL-466](https://www.exasol.com/support/browse/SOL-466)
 
 To simply install uploaded 3rd party plugins and set up a SNMPv3 user you can use the "create-snmp-config" wizard. A full run may look like this:
 ```
