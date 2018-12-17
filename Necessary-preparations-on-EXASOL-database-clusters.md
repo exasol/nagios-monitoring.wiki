@@ -18,7 +18,6 @@ Add that user to all available EXAStorage volumes - not including any temporary 
 Granting access for a specific EXAStorage volume can be done by clicking on "EXAStorage" in the EXAoperation web interface and choosing the desired volume by clicking on the volume name. Now you can edit the volume settings, add the monitoring user to the "Read-only Users" list and apply the changes. This has to be done on all existing volumes.
 ![EXAStorage](https://github.com/EXASOL/nagios-monitoring/raw/master/images/pic11.png)
 ![EXAStorage - Editing Volumes](https://github.com/EXASOL/nagios-monitoring/raw/master/images/pic13.png)
-![EXAStorage - Editing Volumes](https://github.com/EXASOL/nagios-monitoring/raw/master/images/pic11.png)
 
 ### Creating the logservice
 The nagios monitoring bundle also contains an event-based check for cluster log messages. This check needs a logservice with all the desired options and will notify you as soon as there is an entry with a log priority higher than "WARNING". Click on "Monitoring" on the navigation pane where you might already find an appropriate logservice. Otherwise we recommend to create a new logservice with the following options:
