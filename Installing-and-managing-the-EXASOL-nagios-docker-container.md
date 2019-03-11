@@ -3,7 +3,7 @@ The first step for the installation procedure is to create a new docker instance
 root@demo ~ # docker search EXASOL
 NAME                       DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
 exasol/script-languages    Pluggable EXASOL UDF Scripts                    0                    [OK]
-exasol/nagios-monitoring   lighttpd + nagios3 for EXASolution DB inst...   0                    [OK]
+exasol/nagios-monitoring   lighttpd + nagios for EXASolution DB inst...    0                    [OK]
 ```
 
 The nagios monitoring image needs a port for the nagios web interface. If your local port "443" isn't used yet, we suggest to use this port for the web interface. 
@@ -19,8 +19,8 @@ After creating the instance we are able to start it:
 root@demo ~ # docker start exasol-nagios
 exasol-nagios
 ```
-Thats all! Now you have a running Nagios3 enviroment. The login for the Nagios3 web interface is "nagiosadmin" and its default password is "admin". The container uses self-signed SSL certificates which will be automatically created.
-![Nagios3 - Up and Running](/images/pic16.png)
+Thats all! Now you have a running Nagios enviroment. The login for the Nagios web interface, navigate to `https://your_docker_ip:your_local_port`. The container uses a self-signed SSL certificate which will be automatically created. You will be prompted for login credentials. The default username is `nagiosadmin` and the default password is `admin`.
+![Nagios - Up and Running](/images/pic16.png)
 
 ### Adding a cluster
 Adding a cluster is quite simple: you just have to start the configuration wizard and fill out the necessary information. The Nagios configuration files will be generated automatically. The wizard can be started with the following docker command:
@@ -44,10 +44,10 @@ Password:
 Do you want to monitor the database instance "db25_2"? (Y/n)y
 Database monitoring user: exa_monitor
 Password: 
-*** successfully created Nagios3 Configuration file '/etc/nagios3/conf.d/exa_cluster25.cfg'
+*** successfully created Nagios Configuration file '/etc/nagios/conf.d/exa_cluster25.cfg'
 ```
 After adding the cluster, all monitoring services are added to Nagios. You can check by opening the "Services" page:
-![Nagios3 - Services](https://raw.githubusercontent.com/EXASOL/nagios-monitoring/master/images/pic17.png)
+![Nagios - Services](https://raw.githubusercontent.com/EXASOL/nagios-monitoring/master/images/pic17.png)
 
 ### Other operations
 To mange the Nagios system, there exist a few additional methods:
