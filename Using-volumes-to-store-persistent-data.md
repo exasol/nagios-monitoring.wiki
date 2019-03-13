@@ -9,7 +9,7 @@ Path                   | Description
 /opt/pnp4nagios/var    | pnp4nagios RRD storage (performance results)
 
 
-The following example shows how these folder can be stored persistently using bind mounts. Instead of bind mounts you can also use docker volumes instead (see https://docs.docker.com/storage/volumes/ for more information). 
+The following example shows how these folder can be stored persistently using bind mounts. 
 ```
 nstorage="/var/tmp/nagiosstorage"                                                                       #define where to store the Nagios data
 mkdir -p    ${nstorage}/conf ${nstorage}/lib ${nstorage}/cache ${nstorage}/log ${nstorage}/pnp4nagios   #create necessary directories
@@ -30,5 +30,6 @@ docker create -p1443:443 \
 #start up the Nagios container - and enjoy ;)
 docker start exasol-nagios
 ```
+Instead of bind mounts you can also use docker volumes instead (see https://docs.docker.com/storage/volumes/ for more information). 
 
-Hint: you can mount the "/var/lib/nagios" directory in other docker containers to get access to the Nagios socket. This allows additional connectors and tools like Thruk or check_mk to use and manage the Nagios check results.
+**Hint:** you can mount the "/var/lib/nagios" directory in other docker containers to get access to the Nagios socket. This allows additional connectors and tools like Thruk or check_mk to use and manage the Nagios check results.
