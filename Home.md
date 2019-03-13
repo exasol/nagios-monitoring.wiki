@@ -7,5 +7,5 @@ The EXASOL nagios monitoring container provides users a simple starting point fo
 * [Using SNMP plugins](https://github.com/EXASOL/nagios-monitoring/wiki/Using-SNMP-plugins)
 * [Troubleshooting / Known problems](https://github.com/EXASOL/nagios-monitoring/wiki/Troubleshooting---Known-problems)
 * [Plugin Descriptions](https://github.com/EXASOL/nagios-monitoring/wiki/Plugin-Descriptions)
-* [Using volumes to store persistent data](https://github.com/exasol/nagios-monitoring/wiki/Using-volumes-to-store-persistent-data-and-access-the-Nagios-socket)
+* [Using volumes to store persistent data](https://github.com/exasol/nagios-monitoring/wiki/Using-volumes-to-store-persistent-data)
 * [Sources](https://github.com/EXASOL/nagios-monitoring/wiki/Sources---used-3rd-party-licenses)
